@@ -1,0 +1,19 @@
+# Python 虛擬環境
+.venv/
+
+# VS Code 個人設定
+.vscode/
+
+# Python 快取
+__pycache__/
+*.pyc
+
+# 原始資料與會員資料
+level1/
+level2/
+level3/
+work/crm_members_clean.csv
+
+# 老師提供的程式
+self_check.py
+setup.sh
